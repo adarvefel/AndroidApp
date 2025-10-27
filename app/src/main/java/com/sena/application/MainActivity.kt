@@ -162,8 +162,8 @@ fun Home(){
 //    }
 //}
 
-@Preview(showBackground = true, showSystemUi = true, device = NEXUS_5)
-@Composable()
-fun preview(){
-    Home()
-}
+//@Preview(showBackground = true, showSystemUi = true, device = NEXUS_5)
+//@Composable()
+//fun preview(){
+//    Home()
+//}
